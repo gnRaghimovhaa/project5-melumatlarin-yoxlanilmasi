@@ -57,7 +57,7 @@ Təmizlənmiş dataset ayrıca `clean_applications.csv` faylı olaraq saxlanılm
 
 ## Layihə strukturu
 
-
+```
 task-5/
 │
 ├── data/
@@ -81,3 +81,4 @@ task-5/
 ├── Data_Dictionary.md
 │
 └── README.md
+```
